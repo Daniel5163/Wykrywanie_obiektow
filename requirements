@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+numpy
+faster-whisper
+sounddevice
+piper-tts
